@@ -238,4 +238,4 @@ $RECYCLE.BIN/
 .env
 
 # Google/Firebase credentials
-google-application-credentials.json
+google-application-credentials.jsonsrc/*firebase-adminsdk*.json
